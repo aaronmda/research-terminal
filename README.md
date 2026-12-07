@@ -2,7 +2,7 @@
 
 A local, private research dashboard in the spirit of a trader's terminal: command bar, watchlist, daily chart, Finnhub quote / profile / news, and SEC EDGAR filing links. Small Flask app, one HTML template, no database.
 
-> Built with Grok.
+> Built with Claude.
 
 For personal research only. No exchange redistribution or professional use is intended; check each provider's current terms and data entitlements yourself. This is an MVP, not a trading platform or an exhaustive screener.
 
