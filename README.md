@@ -21,6 +21,8 @@ Never paste keys into the browser.
 ## Use
 Type a ticker, `/news TICKER`, or `/filings TICKER`. The watchlist persists in the browser's localStorage. The chart uses delayed daily Stooq history and works without a Finnhub key. The chart library loads from a CDN, so internet access is required.
 
+If Stooq answers with a browser-check page instead of CSV, the daily chart will show an error rather than a line. The SEC company list uses hyphenated class-share tickers (`BRK-B`); the app also accepts the dotted form (`BRK.B`) when looking up filings.
+
 Do not expose this development server to the public internet. Add authentication and production hosting controls before any remote access.
 
 ## License
